@@ -1,0 +1,53 @@
+<html>
+    <head>
+        <style>
+            body{
+                background-color: #18191A !important;
+                color: white !important;
+            }
+        </style>
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+    </head>
+
+    <body>
+
+        <h1 class="text-center py-5" id="demo">Data Manager</h1>
+        <div class="container my-5">
+
+            <label for="productNameInput" class="my-2">ProductName :</label>
+            <input type="text" placeholder="Product Name" class="form-control mb-3" id="productNameInput" name="productName">
+           
+            <label for="productPriceInput" class="my-2">ProductPrice :</label>
+            <input type="Number" placeholder="Product Price" class="form-control mb-3" id="productPriceInput" name="productPrice">
+           
+            <label for="productCategoryInput" class="my-2">ProductCategory :</label>
+            <input type="text" placeholder="Product Category" class="form-control mb-3" id="productCategoryInput" name="productCategory">
+           
+            <label for="productDescInput" class="my-2">ProductDesc :</label>
+            <textarea type="text" placeholder="Product Description" class="form-control mb-3" id="productDescInput" name="productDesc"></textarea>
+
+            <button id="addUpdateProduct" class="btn btn-outline-light ms-auto d-block" onclick="addProduct()">Add Product</button>
+
+            <input id="searchInput" type="text" class="form-control w-50 m-auto my-5" placeholder="Search..." onkeyup="displayProducts()">
+
+            <table class=" table text-white text-center my-5">
+                <thead>
+                    <th>Index</th>
+                    <th>Product Name</th>
+                    <th>Product Price</th>
+                    <th>Product Category</th>
+                    <th>Product Desc</th>
+                    <th>Update</th>
+                    <th>Delete</th>
+                </thead>
+                <tbody id="tBody">
+       
+                </tbody>
+            </table>
+        </div>
+
+
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/index.js"></script>
+    </body>
+</html>
